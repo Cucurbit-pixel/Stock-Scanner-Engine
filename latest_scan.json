@@ -1,20 +1,20 @@
 {
-  "scan_time": "2026-12-03 16:09:10",
-  "vix": 19.31,
+  "scan_time": "2026-12-04 21:43:26",
+  "vix": 21.67,
   "total_stocks": 38,
-  "triggered_count": 9,
+  "triggered_count": 7,
   "results": [
     {
-      "code": "MU",
-      "name": "美光科技",
-      "price": 767.0650024414062,
+      "code": "AMD",
+      "name": "超微",
+      "price": 451.1400146484375,
       "indicators": {
         "trend": {
           "alignment": "震盪整理",
           "signal": 0
         },
         "rsi": {
-          "rsi": 51.3,
+          "rsi": 45.6,
           "signal": 0
         },
         "macd": {
@@ -22,7 +22,7 @@
           "signal_strength": 2
         },
         "rs_rating": 99,
-        "atr_pct": 0.3643
+        "atr_pct": 0.4956
       },
       "composite": {
         "score": 82,
@@ -30,59 +30,25 @@
         "emoji": "🚀🚀🚀"
       },
       "risk": {
-        "entry": 751.72,
-        "stop_loss": 714.14,
-        "take_profit": 811.86,
-        "kelly_pct": 7.1,
+        "entry": 442.12,
+        "stop_loss": 420.01,
+        "take_profit": 477.49,
+        "kelly_pct": 6.4,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "AVGO",
-      "name": "博通",
-      "price": 343.45001220703125,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 54.2,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.2673
-      },
-      "composite": {
-        "score": 58,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 336.58,
-        "stop_loss": 319.75,
-        "take_profit": 363.51,
-        "kelly_pct": 3.8,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "RMBS",
       "name": "Rambus",
-      "price": 84.65989685058594,
+      "price": 77.62000274658203,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 54.4,
+          "rsi": 47.6,
           "signal": 0
         },
         "macd": {
@@ -90,7 +56,7 @@
           "signal_strength": 2
         },
         "rs_rating": 99,
-        "atr_pct": 0.3336
+        "atr_pct": 0.3638
       },
       "composite": {
         "score": 58,
@@ -98,25 +64,25 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 82.97,
-        "stop_loss": 78.82,
-        "take_profit": 89.6,
-        "kelly_pct": 3.8,
+        "entry": 76.07,
+        "stop_loss": 72.26,
+        "take_profit": 82.15,
+        "kelly_pct": 3.4,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
-      "code": "LRCX",
-      "name": "Lam Research",
-      "price": 212.88999938964844,
+      "code": "MU",
+      "name": "美光科技",
+      "price": 727.0800170898438,
       "indicators": {
         "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
+          "alignment": "震盪整理",
+          "signal": 0
         },
         "rsi": {
-          "rsi": 47.8,
+          "rsi": 47.9,
           "signal": 0
         },
         "macd": {
@@ -124,33 +90,67 @@
           "signal_strength": 2
         },
         "rs_rating": 99,
-        "atr_pct": 0.3291
+        "atr_pct": 0.3843
       },
       "composite": {
-        "score": 58,
+        "score": 82,
+        "recommendation": "STRONG_BUY",
+        "emoji": "🚀🚀🚀"
+      },
+      "risk": {
+        "entry": 712.54,
+        "stop_loss": 676.91,
+        "take_profit": 769.54,
+        "kelly_pct": 6.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "STX",
+      "name": "Seagate",
+      "price": 543.1199951171875,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 47.0,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.335
+      },
+      "composite": {
+        "score": 51,
         "recommendation": "NEUTRAL",
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 208.63,
-        "stop_loss": 198.2,
-        "take_profit": 225.32,
-        "kelly_pct": 3.8,
+        "entry": 532.26,
+        "stop_loss": 505.64,
+        "take_profit": 574.84,
+        "kelly_pct": 2.2,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "WDC",
       "name": "Western Digital",
-      "price": 336.6549987792969,
+      "price": 315.6400146484375,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 54.1,
+          "rsi": 49.4,
           "signal": 0
         },
         "macd": {
@@ -158,7 +158,7 @@
           "signal_strength": 1
         },
         "rs_rating": 99,
-        "atr_pct": 0.2971
+        "atr_pct": 0.3169
       },
       "composite": {
         "score": 51,
@@ -166,25 +166,25 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 329.92,
-        "stop_loss": 313.43,
-        "take_profit": 356.32,
-        "kelly_pct": 2.4,
+        "entry": 309.33,
+        "stop_loss": 293.86,
+        "take_profit": 334.07,
+        "kelly_pct": 2.2,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "TER",
       "name": "Teradyne",
-      "price": 258.6700134277344,
+      "price": 235.60000610351562,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 50.7,
+          "rsi": 44.5,
           "signal": 0
         },
         "macd": {
@@ -192,7 +192,7 @@
           "signal_strength": 1
         },
         "rs_rating": 99,
-        "atr_pct": 0.3182
+        "atr_pct": 0.3494
       },
       "composite": {
         "score": 51,
@@ -200,18 +200,120 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 253.5,
-        "stop_loss": 240.82,
-        "take_profit": 273.78,
-        "kelly_pct": 2.4,
+        "entry": 230.89,
+        "stop_loss": 219.34,
+        "take_profit": 249.36,
+        "kelly_pct": 2.2,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "AVGO",
+      "name": "博通",
+      "price": 317.17999267578125,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 45.9,
+          "signal": 0
+        },
+        "macd": {
+          "status": "金叉 📈",
+          "signal_strength": 2
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.2895
+      },
+      "composite": {
+        "score": 58,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 310.84,
+        "stop_loss": 295.29,
+        "take_profit": 335.7,
+        "kelly_pct": 3.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "QCOM",
+      "name": "高通",
+      "price": 161.97000122070312,
+      "indicators": {
+        "trend": {
+          "alignment": "震盪整理",
+          "signal": 0
+        },
+        "rsi": {
+          "rsi": 44.8,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 43,
+        "atr_pct": 0.2116
+      },
+      "composite": {
+        "score": 57,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 158.73,
+        "stop_loss": 150.79,
+        "take_profit": 171.43,
+        "kelly_pct": 3.3,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "INTC",
       "name": "英特爾",
-      "price": 63.28499984741211,
+      "price": 58.5099983215332,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 42.7,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.2547
+      },
+      "composite": {
+        "score": 51,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 57.34,
+        "stop_loss": 54.47,
+        "take_profit": 61.93,
+        "kelly_pct": 2.2,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "KLAC",
+      "name": "KLA",
+      "price": 145.64999389648438,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
@@ -226,7 +328,7 @@
           "signal_strength": 1
         },
         "rs_rating": 99,
-        "atr_pct": 0.2354
+        "atr_pct": 0.288
       },
       "composite": {
         "score": 51,
@@ -234,101 +336,33 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 62.02,
-        "stop_loss": 58.92,
-        "take_profit": 66.98,
-        "kelly_pct": 2.4,
+        "entry": 142.74,
+        "stop_loss": 135.6,
+        "take_profit": 154.16,
+        "kelly_pct": 2.2,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "STX",
-      "name": "Seagate",
-      "price": 593.0700073242188,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 53.2,
-          "signal": 0
-        },
-        "macd": {
-          "status": "多頭動能",
-          "signal_strength": 1
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.3068
-      },
-      "composite": {
-        "score": 51,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 581.21,
-        "stop_loss": 552.15,
-        "take_profit": 627.71,
-        "kelly_pct": 2.4,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "QCOM",
-      "name": "高通",
-      "price": 168.23500061035156,
-      "indicators": {
-        "trend": {
-          "alignment": "震盪整理",
-          "signal": 0
-        },
-        "rsi": {
-          "rsi": 48.9,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 42,
-        "atr_pct": 0.2089
-      },
-      "composite": {
-        "score": 64,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 164.87,
-        "stop_loss": 156.63,
-        "take_profit": 178.06,
-        "kelly_pct": 5.0,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "PLAB",
       "name": "Photronics",
-      "price": 27.90999984741211,
+      "price": 26.329999923706055,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 52.7,
+          "rsi": 47.0,
           "signal": 0
         },
         "macd": {
           "status": "金叉 📈",
           "signal_strength": 2
         },
-        "rs_rating": 56,
-        "atr_pct": 0.225
+        "rs_rating": 57,
+        "atr_pct": 0.2385
       },
       "composite": {
         "score": 40,
@@ -336,25 +370,25 @@
         "emoji": "🔻🔻"
       },
       "risk": {
-        "entry": 28.47,
-        "stop_loss": 29.89,
-        "take_profit": 26.19,
+        "entry": 26.86,
+        "stop_loss": 28.2,
+        "take_profit": 24.71,
         "kelly_pct": 0.3,
         "is_short": true,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "AMAT",
       "name": "Applied Materials",
-      "price": 347.8800048828125,
+      "price": 321.6000061035156,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 47.2,
+          "rsi": 41.8,
           "signal": 0
         },
         "macd": {
@@ -362,7 +396,7 @@
           "signal_strength": 2
         },
         "rs_rating": 99,
-        "atr_pct": 0.3313
+        "atr_pct": 0.3583
       },
       "composite": {
         "score": 58,
@@ -370,59 +404,25 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 340.92,
-        "stop_loss": 323.88,
-        "take_profit": 368.2,
-        "kelly_pct": 3.8,
+        "entry": 315.17,
+        "stop_loss": 299.41,
+        "take_profit": 340.38,
+        "kelly_pct": 3.4,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
-      "code": "AMD",
-      "name": "超微",
-      "price": 488.92498779296875,
-      "indicators": {
-        "trend": {
-          "alignment": "震盪整理",
-          "signal": 0
-        },
-        "rsi": {
-          "rsi": 50.5,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.4573
-      },
-      "composite": {
-        "score": 82,
-        "recommendation": "STRONG_BUY",
-        "emoji": "🚀🚀🚀"
-      },
-      "risk": {
-        "entry": 479.15,
-        "stop_loss": 455.19,
-        "take_profit": 517.48,
-        "kelly_pct": 7.1,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "GLW",
-      "name": "Corning",
-      "price": 121.41999816894531,
+      "code": "LRCX",
+      "name": "Lam Research",
+      "price": 196.5,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 53.9,
+          "rsi": 42.6,
           "signal": 0
         },
         "macd": {
@@ -430,7 +430,7 @@
           "signal_strength": 2
         },
         "rs_rating": 99,
-        "atr_pct": 0.2561
+        "atr_pct": 0.3566
       },
       "composite": {
         "score": 58,
@@ -438,101 +438,67 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 118.99,
-        "stop_loss": 113.04,
-        "take_profit": 128.51,
-        "kelly_pct": 3.8,
+        "entry": 192.57,
+        "stop_loss": 182.94,
+        "take_profit": 207.98,
+        "kelly_pct": 3.4,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "KLAC",
-      "name": "KLA",
-      "price": 155.9600067138672,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 53.2,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.2689
-      },
-      "composite": {
-        "score": 58,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 152.84,
-        "stop_loss": 145.2,
-        "take_profit": 165.07,
-        "kelly_pct": 3.8,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "LITE",
       "name": "Lumentum",
-      "price": 632.5750122070312,
+      "price": 577.8699951171875,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 51.0,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.3927
-      },
-      "composite": {
-        "score": 58,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 619.92,
-        "stop_loss": 588.93,
-        "take_profit": 669.52,
-        "kelly_pct": 3.8,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "AAOI",
-      "name": "Applied Optoelectronics",
-      "price": 45.44499969482422,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 42.4,
+          "rsi": 45.9,
           "signal": 0
         },
         "macd": {
           "status": "多頭動能",
           "signal_strength": 1
         },
-        "rs_rating": 52,
-        "atr_pct": 0.5576
+        "rs_rating": 99,
+        "atr_pct": 0.4299
+      },
+      "composite": {
+        "score": 51,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 566.31,
+        "stop_loss": 538.0,
+        "take_profit": 611.62,
+        "kelly_pct": 2.2,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "AAOI",
+      "name": "Applied Optoelectronics",
+      "price": 39.25,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 36.5,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 67,
+        "atr_pct": 0.6456
       },
       "composite": {
         "score": 33,
@@ -540,25 +506,25 @@
         "emoji": "🔻🔻"
       },
       "risk": {
-        "entry": 46.35,
-        "stop_loss": 48.67,
-        "take_profit": 42.65,
+        "entry": 40.04,
+        "stop_loss": 42.04,
+        "take_profit": 36.83,
         "kelly_pct": 0.0,
         "is_short": true,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "COHR",
       "name": "Coherent",
-      "price": 275.19000244140625,
+      "price": 244.3000030517578,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 61.5,
+          "rsi": 53.2,
           "signal": 0
         },
         "macd": {
@@ -566,7 +532,7 @@
           "signal_strength": 1
         },
         "rs_rating": 99,
-        "atr_pct": 0.4225
+        "atr_pct": 0.4167
       },
       "composite": {
         "score": 51,
@@ -574,25 +540,25 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 269.69,
-        "stop_loss": 256.2,
-        "take_profit": 291.26,
-        "kelly_pct": 2.4,
+        "entry": 239.41,
+        "stop_loss": 227.44,
+        "take_profit": 258.57,
+        "kelly_pct": 2.2,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "MTSI",
       "name": "MACOM",
-      "price": 249.439697265625,
+      "price": 226.35000610351562,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 54.8,
+          "rsi": 48.4,
           "signal": 0
         },
         "macd": {
@@ -600,7 +566,7 @@
           "signal_strength": 2
         },
         "rs_rating": 99,
-        "atr_pct": 0.3085
+        "atr_pct": 0.34
       },
       "composite": {
         "score": 58,
@@ -608,127 +574,25 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 244.45,
-        "stop_loss": 232.23,
-        "take_profit": 264.01,
-        "kelly_pct": 3.8,
+        "entry": 221.82,
+        "stop_loss": 210.73,
+        "take_profit": 239.57,
+        "kelly_pct": 3.4,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
-      "code": "VIAV",
-      "name": "Viavi Solutions",
-      "price": 34.349998474121094,
+      "code": "GLW",
+      "name": "Corning",
+      "price": 112.93000030517578,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 57.0,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.3031
-      },
-      "composite": {
-        "score": 58,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 33.66,
-        "stop_loss": 31.98,
-        "take_profit": 36.36,
-        "kelly_pct": 3.8,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "MSFT",
-      "name": "微軟",
-      "price": 466.82000732421875,
-      "indicators": {
-        "trend": {
-          "alignment": "震盪整理",
-          "signal": 0
-        },
-        "rsi": {
-          "rsi": 31.7,
-          "signal": 0
-        },
-        "macd": {
-          "status": "空頭動能",
-          "signal_strength": -1
-        },
-        "rs_rating": 50,
-        "atr_pct": 0.1973
-      },
-      "composite": {
-        "score": 43,
-        "recommendation": "SELL",
-        "emoji": "🔻🔻"
-      },
-      "risk": {
-        "entry": 476.16,
-        "stop_loss": 499.96,
-        "take_profit": 438.06,
-        "kelly_pct": 0.9,
-        "is_short": true,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "AMZN",
-      "name": "亞馬遜",
-      "price": 259.92401123046875,
-      "indicators": {
-        "trend": {
-          "alignment": "多頭排列",
-          "signal": 3
-        },
-        "rsi": {
-          "rsi": 51.8,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 75,
-        "atr_pct": 0.1515
-      },
-      "composite": {
-        "score": 94,
-        "recommendation": "STRONG_BUY",
-        "emoji": "🚀🚀🚀"
-      },
-      "risk": {
-        "entry": 254.73,
-        "stop_loss": 241.99,
-        "take_profit": 275.1,
-        "kelly_pct": 7.1,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "GOOGL",
-      "name": "谷歌",
-      "price": 291.79998779296875,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 49.1,
+          "rsi": 48.1,
           "signal": 0
         },
         "macd": {
@@ -736,7 +600,7 @@
           "signal_strength": 1
         },
         "rs_rating": 99,
-        "atr_pct": 0.1448
+        "atr_pct": 0.2753
       },
       "composite": {
         "score": 51,
@@ -744,161 +608,25 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 285.96,
-        "stop_loss": 271.67,
-        "take_profit": 308.84,
-        "kelly_pct": 2.4,
+        "entry": 110.67,
+        "stop_loss": 105.14,
+        "take_profit": 119.53,
+        "kelly_pct": 2.2,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
-      "code": "TSLA",
-      "name": "特斯拉",
-      "price": 426.7200012207031,
-      "indicators": {
-        "trend": {
-          "alignment": "多頭排列",
-          "signal": 3
-        },
-        "rsi": {
-          "rsi": 63.2,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 74,
-        "atr_pct": 0.2102
-      },
-      "composite": {
-        "score": 94,
-        "recommendation": "STRONG_BUY",
-        "emoji": "🚀🚀🚀"
-      },
-      "risk": {
-        "entry": 418.19,
-        "stop_loss": 397.28,
-        "take_profit": 451.64,
-        "kelly_pct": 7.1,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "META",
-      "name": "Meta",
-      "price": 635.72998046875,
-      "indicators": {
-        "trend": {
-          "alignment": "震盪整理",
-          "signal": 0
-        },
-        "rsi": {
-          "rsi": 51.3,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 42,
-        "atr_pct": 0.1527
-      },
-      "composite": {
-        "score": 64,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 623.02,
-        "stop_loss": 591.86,
-        "take_profit": 672.86,
-        "kelly_pct": 5.0,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "AAPL",
-      "name": "蘋果",
-      "price": 345.17999267578125,
-      "indicators": {
-        "trend": {
-          "alignment": "多頭排列",
-          "signal": 3
-        },
-        "rsi": {
-          "rsi": 46.3,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.0653
-      },
-      "composite": {
-        "score": 100,
-        "recommendation": "STRONG_BUY",
-        "emoji": "🚀🚀🚀"
-      },
-      "risk": {
-        "entry": 338.28,
-        "stop_loss": 321.36,
-        "take_profit": 365.34,
-        "kelly_pct": 10.9,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "NFLX",
-      "name": "Netflix",
-      "price": 59.154998779296875,
+      "code": "VIAV",
+      "name": "Viavi Solutions",
+      "price": 30.950000762939453,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 39.6,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 1,
-        "atr_pct": 0.1848
-      },
-      "composite": {
-        "score": 40,
-        "recommendation": "SELL",
-        "emoji": "🔻🔻"
-      },
-      "risk": {
-        "entry": 60.34,
-        "stop_loss": 63.36,
-        "take_profit": 55.51,
-        "kelly_pct": 0.3,
-        "is_short": true,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "PLTR",
-      "name": "Palantir",
-      "price": 183.30999755859375,
-      "indicators": {
-        "trend": {
-          "alignment": "震盪整理",
-          "signal": 0
-        },
-        "rsi": {
-          "rsi": 58.1,
+          "rsi": 49.5,
           "signal": 0
         },
         "macd": {
@@ -906,109 +634,41 @@
           "signal_strength": 1
         },
         "rs_rating": 99,
-        "atr_pct": 0.2296
+        "atr_pct": 0.3202
       },
       "composite": {
-        "score": 75,
-        "recommendation": "BUY",
-        "emoji": "🚀🚀"
+        "score": 51,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
       },
       "risk": {
-        "entry": 179.64,
-        "stop_loss": 170.66,
-        "take_profit": 194.02,
-        "kelly_pct": 7.1,
+        "entry": 30.33,
+        "stop_loss": 28.81,
+        "take_profit": 32.76,
+        "kelly_pct": 2.2,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "COST",
-      "name": "好市多",
-      "price": 1097.3900146484375,
-      "indicators": {
-        "trend": {
-          "alignment": "多頭排列",
-          "signal": 3
-        },
-        "rsi": {
-          "rsi": 62.2,
-          "signal": 0
-        },
-        "macd": {
-          "status": "空頭動能",
-          "signal_strength": -1
-        },
-        "rs_rating": 57,
-        "atr_pct": 0.0735
-      },
-      "composite": {
-        "score": 67,
-        "recommendation": "BUY",
-        "emoji": "🚀🚀"
-      },
-      "risk": {
-        "entry": 1075.44,
-        "stop_loss": 1021.67,
-        "take_profit": 1161.48,
-        "kelly_pct": 7.6,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "CRM",
-      "name": "Salesforce",
-      "price": 174.27000427246094,
-      "indicators": {
-        "trend": {
-          "alignment": "震盪整理",
-          "signal": 0
-        },
-        "rsi": {
-          "rsi": 27.2,
-          "signal": 3
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 1,
-        "atr_pct": 0.353
-      },
-      "composite": {
-        "score": 82,
-        "recommendation": "STRONG_BUY",
-        "emoji": "🚀🚀🚀"
-      },
-      "risk": {
-        "entry": 170.78,
-        "stop_loss": 162.25,
-        "take_profit": 184.45,
-        "kelly_pct": 7.1,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
       "code": "NVDA",
       "name": "英偉達",
-      "price": 151.11000061035156,
+      "price": 138.80999755859375,
       "indicators": {
         "trend": {
           "alignment": "空頭排列",
           "signal": -3
         },
         "rsi": {
-          "rsi": 39.4,
+          "rsi": 34.6,
           "signal": 0
         },
         "macd": {
           "status": "金叉 📈",
           "signal_strength": 2
         },
-        "rs_rating": 49,
-        "atr_pct": 0.4748
+        "rs_rating": 34,
+        "atr_pct": 0.5072
       },
       "composite": {
         "score": 40,
@@ -1016,203 +676,33 @@
         "emoji": "🔻🔻"
       },
       "risk": {
-        "entry": 154.13,
-        "stop_loss": 161.84,
-        "take_profit": 141.8,
+        "entry": 141.59,
+        "stop_loss": 148.67,
+        "take_profit": 130.26,
         "kelly_pct": 0.3,
         "is_short": true,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
-      "code": "ADBE",
-      "name": "Adobe",
-      "price": 216.4600067138672,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 35.0,
-          "signal": 0
-        },
-        "macd": {
-          "status": "空頭動能",
-          "signal_strength": -1
-        },
-        "rs_rating": 1,
-        "atr_pct": 0.1789
-      },
-      "composite": {
-        "score": 19,
-        "recommendation": "SELL",
-        "emoji": "🔻🔻"
-      },
-      "risk": {
-        "entry": 220.79,
-        "stop_loss": 231.83,
-        "take_profit": 203.13,
-        "kelly_pct": 0.0,
-        "is_short": true,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "SNOW",
-      "name": "Snowflake",
-      "price": 283.4049987792969,
-      "indicators": {
-        "trend": {
-          "alignment": "震盪整理",
-          "signal": 0
-        },
-        "rsi": {
-          "rsi": 46.5,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 99,
-        "atr_pct": 0.2086
-      },
-      "composite": {
-        "score": 82,
-        "recommendation": "STRONG_BUY",
-        "emoji": "🚀🚀🚀"
-      },
-      "risk": {
-        "entry": 277.74,
-        "stop_loss": 263.85,
-        "take_profit": 299.96,
-        "kelly_pct": 7.1,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "COIN",
-      "name": "Coinbase",
-      "price": 100.80000305175781,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 31.6,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 1,
-        "atr_pct": 0.5625
-      },
-      "composite": {
-        "score": 40,
-        "recommendation": "SELL",
-        "emoji": "🔻🔻"
-      },
-      "risk": {
-        "entry": 102.82,
-        "stop_loss": 107.96,
-        "take_profit": 94.59,
-        "kelly_pct": 0.3,
-        "is_short": true,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "UBER",
-      "name": "Uber",
-      "price": 63.970001220703125,
-      "indicators": {
-        "trend": {
-          "alignment": "空頭排列",
-          "signal": -3
-        },
-        "rsi": {
-          "rsi": 38.3,
-          "signal": 0
-        },
-        "macd": {
-          "status": "空頭動能",
-          "signal_strength": -1
-        },
-        "rs_rating": 17,
-        "atr_pct": 0.1246
-      },
-      "composite": {
-        "score": 19,
-        "recommendation": "SELL",
-        "emoji": "🔻🔻"
-      },
-      "risk": {
-        "entry": 65.25,
-        "stop_loss": 68.51,
-        "take_profit": 60.03,
-        "kelly_pct": 0.0,
-        "is_short": true,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "V",
-      "name": "Visa",
-      "price": 429.79998779296875,
+      "code": "AMZN",
+      "name": "亞馬遜",
+      "price": 254.52000427246094,
       "indicators": {
         "trend": {
           "alignment": "多頭排列",
           "signal": 3
         },
         "rsi": {
-          "rsi": 59.6,
+          "rsi": 48.0,
           "signal": 0
         },
         "macd": {
           "status": "金叉 📈",
           "signal_strength": 2
         },
-        "rs_rating": 99,
-        "atr_pct": 0.0965
-      },
-      "composite": {
-        "score": 100,
-        "recommendation": "STRONG_BUY",
-        "emoji": "🚀🚀🚀"
-      },
-      "risk": {
-        "entry": 421.2,
-        "stop_loss": 400.14,
-        "take_profit": 454.9,
-        "kelly_pct": 7.4,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "PYPL",
-      "name": "PayPal",
-      "price": 57.959999084472656,
-      "indicators": {
-        "trend": {
-          "alignment": "多頭排列",
-          "signal": 3
-        },
-        "rsi": {
-          "rsi": 51.0,
-          "signal": 0
-        },
-        "macd": {
-          "status": "金叉 📈",
-          "signal_strength": 2
-        },
-        "rs_rating": 1,
-        "atr_pct": 0.1325
+        "rs_rating": 69,
+        "atr_pct": 0.1547
       },
       "composite": {
         "score": 88,
@@ -1220,67 +710,135 @@
         "emoji": "🚀🚀🚀"
       },
       "risk": {
-        "entry": 56.8,
-        "stop_loss": 53.96,
-        "take_profit": 61.34,
-        "kelly_pct": 7.1,
+        "entry": 249.43,
+        "stop_loss": 236.96,
+        "take_profit": 269.38,
+        "kelly_pct": 6.4,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
       }
     },
     {
-      "code": "DIS",
-      "name": "迪士尼",
-      "price": 130.22000122070312,
-      "indicators": {
-        "trend": {
-          "alignment": "多頭排列",
-          "signal": 3
-        },
-        "rsi": {
-          "rsi": 71.8,
-          "signal": -3
-        },
-        "macd": {
-          "status": "多頭動能",
-          "signal_strength": 1
-        },
-        "rs_rating": 57,
-        "atr_pct": 0.1371
-      },
-      "composite": {
-        "score": 63,
-        "recommendation": "NEUTRAL",
-        "emoji": "➡️"
-      },
-      "risk": {
-        "entry": 127.62,
-        "stop_loss": 121.23,
-        "take_profit": 137.82,
-        "kelly_pct": 4.8,
-        "is_short": false,
-        "risk_note": "VIX乘數:1.0"
-      }
-    },
-    {
-      "code": "JPM",
-      "name": "摩根大通",
-      "price": 321.31500244140625,
+      "code": "META",
+      "name": "Meta",
+      "price": 625.7000122070312,
       "indicators": {
         "trend": {
           "alignment": "震盪整理",
           "signal": 0
         },
         "rsi": {
-          "rsi": 42.4,
+          "rsi": 48.8,
           "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 47,
+        "atr_pct": 0.1551
+      },
+      "composite": {
+        "score": 57,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 613.19,
+        "stop_loss": 582.53,
+        "take_profit": 662.24,
+        "kelly_pct": 3.3,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "GOOGL",
+      "name": "谷歌",
+      "price": 285.3900146484375,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 45.6,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.148
+      },
+      "composite": {
+        "score": 51,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 279.68,
+        "stop_loss": 265.7,
+        "take_profit": 302.06,
+        "kelly_pct": 2.2,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "TSLA",
+      "name": "特斯拉",
+      "price": 410.6499938964844,
+      "indicators": {
+        "trend": {
+          "alignment": "多頭排列",
+          "signal": 3
+        },
+        "rsi": {
+          "rsi": 56.6,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 62,
+        "atr_pct": 0.2098
+      },
+      "composite": {
+        "score": 81,
+        "recommendation": "STRONG_BUY",
+        "emoji": "🚀🚀🚀"
+      },
+      "risk": {
+        "entry": 402.44,
+        "stop_loss": 382.32,
+        "take_profit": 434.63,
+        "kelly_pct": 6.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "MSFT",
+      "name": "微軟",
+      "price": 450.0,
+      "indicators": {
+        "trend": {
+          "alignment": "震盪整理",
+          "signal": 0
+        },
+        "rsi": {
+          "rsi": 27.1,
+          "signal": 3
         },
         "macd": {
           "status": "空頭動能",
           "signal_strength": -1
         },
-        "rs_rating": 92,
-        "atr_pct": 0.1575
+        "rs_rating": 45,
+        "atr_pct": 0.2268
       },
       "composite": {
         "score": 61,
@@ -1288,12 +846,454 @@
         "emoji": "➡️"
       },
       "risk": {
-        "entry": 314.89,
-        "stop_loss": 299.14,
-        "take_profit": 340.08,
-        "kelly_pct": 4.4,
+        "entry": 441.0,
+        "stop_loss": 418.95,
+        "take_profit": 476.28,
+        "kelly_pct": 4.0,
         "is_short": false,
-        "risk_note": "VIX乘數:1.0"
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "COST",
+      "name": "好市多",
+      "price": 1105.0400390625,
+      "indicators": {
+        "trend": {
+          "alignment": "多頭排列",
+          "signal": 3
+        },
+        "rsi": {
+          "rsi": 64.4,
+          "signal": 0
+        },
+        "macd": {
+          "status": "空頭動能",
+          "signal_strength": -1
+        },
+        "rs_rating": 64,
+        "atr_pct": 0.073
+      },
+      "composite": {
+        "score": 67,
+        "recommendation": "BUY",
+        "emoji": "🚀🚀"
+      },
+      "risk": {
+        "entry": 1082.94,
+        "stop_loss": 1028.79,
+        "take_profit": 1169.57,
+        "kelly_pct": 6.9,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "AAPL",
+      "name": "蘋果",
+      "price": 345.8699951171875,
+      "indicators": {
+        "trend": {
+          "alignment": "多頭排列",
+          "signal": 3
+        },
+        "rsi": {
+          "rsi": 46.9,
+          "signal": 0
+        },
+        "macd": {
+          "status": "死叉 📉",
+          "signal_strength": -2
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.0651
+      },
+      "composite": {
+        "score": 78,
+        "recommendation": "BUY",
+        "emoji": "🚀🚀"
+      },
+      "risk": {
+        "entry": 338.95,
+        "stop_loss": 322.0,
+        "take_profit": 366.07,
+        "kelly_pct": 9.9,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "PLTR",
+      "name": "Palantir",
+      "price": 177.9199981689453,
+      "indicators": {
+        "trend": {
+          "alignment": "震盪整理",
+          "signal": 0
+        },
+        "rsi": {
+          "rsi": 53.9,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.2395
+      },
+      "composite": {
+        "score": 75,
+        "recommendation": "BUY",
+        "emoji": "🚀🚀"
+      },
+      "risk": {
+        "entry": 174.36,
+        "stop_loss": 165.64,
+        "take_profit": 188.31,
+        "kelly_pct": 6.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "SNOW",
+      "name": "Snowflake",
+      "price": 293.19000244140625,
+      "indicators": {
+        "trend": {
+          "alignment": "震盪整理",
+          "signal": 0
+        },
+        "rsi": {
+          "rsi": 50.7,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.2016
+      },
+      "composite": {
+        "score": 75,
+        "recommendation": "BUY",
+        "emoji": "🚀🚀"
+      },
+      "risk": {
+        "entry": 287.33,
+        "stop_loss": 272.96,
+        "take_profit": 310.31,
+        "kelly_pct": 6.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "COIN",
+      "name": "Coinbase",
+      "price": 91.31999969482422,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 27.7,
+          "signal": 3
+        },
+        "macd": {
+          "status": "金叉 📈",
+          "signal_strength": 2
+        },
+        "rs_rating": 1,
+        "atr_pct": 0.5374
+      },
+      "composite": {
+        "score": 58,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 89.49,
+        "stop_loss": 85.02,
+        "take_profit": 96.65,
+        "kelly_pct": 3.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "UBER",
+      "name": "Uber",
+      "price": 64.55999755859375,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 39.8,
+          "signal": 0
+        },
+        "macd": {
+          "status": "空頭動能",
+          "signal_strength": -1
+        },
+        "rs_rating": 40,
+        "atr_pct": 0.1235
+      },
+      "composite": {
+        "score": 19,
+        "recommendation": "SELL",
+        "emoji": "🔻🔻"
+      },
+      "risk": {
+        "entry": 65.85,
+        "stop_loss": 69.14,
+        "take_profit": 60.58,
+        "kelly_pct": 0.0,
+        "is_short": true,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "CRM",
+      "name": "Salesforce",
+      "price": 180.22999572753906,
+      "indicators": {
+        "trend": {
+          "alignment": "震盪整理",
+          "signal": 0
+        },
+        "rsi": {
+          "rsi": 29.6,
+          "signal": 3
+        },
+        "macd": {
+          "status": "金叉 📈",
+          "signal_strength": 2
+        },
+        "rs_rating": 1,
+        "atr_pct": 0.2892
+      },
+      "composite": {
+        "score": 82,
+        "recommendation": "STRONG_BUY",
+        "emoji": "🚀🚀🚀"
+      },
+      "risk": {
+        "entry": 176.63,
+        "stop_loss": 167.79,
+        "take_profit": 190.76,
+        "kelly_pct": 6.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "ADBE",
+      "name": "Adobe",
+      "price": 218.60000610351562,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 36.6,
+          "signal": 0
+        },
+        "macd": {
+          "status": "空頭動能",
+          "signal_strength": -1
+        },
+        "rs_rating": 1,
+        "atr_pct": 0.1737
+      },
+      "composite": {
+        "score": 19,
+        "recommendation": "SELL",
+        "emoji": "🔻🔻"
+      },
+      "risk": {
+        "entry": 222.97,
+        "stop_loss": 234.12,
+        "take_profit": 205.13,
+        "kelly_pct": 0.0,
+        "is_short": true,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "PYPL",
+      "name": "PayPal",
+      "price": 57.5099983215332,
+      "indicators": {
+        "trend": {
+          "alignment": "多頭排列",
+          "signal": 3
+        },
+        "rsi": {
+          "rsi": 49.2,
+          "signal": 0
+        },
+        "macd": {
+          "status": "金叉 📈",
+          "signal_strength": 2
+        },
+        "rs_rating": 1,
+        "atr_pct": 0.1312
+      },
+      "composite": {
+        "score": 88,
+        "recommendation": "STRONG_BUY",
+        "emoji": "🚀🚀🚀"
+      },
+      "risk": {
+        "entry": 56.36,
+        "stop_loss": 53.54,
+        "take_profit": 60.87,
+        "kelly_pct": 6.4,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "NFLX",
+      "name": "Netflix",
+      "price": 57.97999954223633,
+      "indicators": {
+        "trend": {
+          "alignment": "空頭排列",
+          "signal": -3
+        },
+        "rsi": {
+          "rsi": 36.4,
+          "signal": 0
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 1,
+        "atr_pct": 0.138
+      },
+      "composite": {
+        "score": 33,
+        "recommendation": "SELL",
+        "emoji": "🔻🔻"
+      },
+      "risk": {
+        "entry": 59.14,
+        "stop_loss": 62.1,
+        "take_profit": 54.41,
+        "kelly_pct": 0.0,
+        "is_short": true,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "V",
+      "name": "Visa",
+      "price": 430.9700012207031,
+      "indicators": {
+        "trend": {
+          "alignment": "多頭排列",
+          "signal": 3
+        },
+        "rsi": {
+          "rsi": 60.5,
+          "signal": 0
+        },
+        "macd": {
+          "status": "金叉 📈",
+          "signal_strength": 2
+        },
+        "rs_rating": 99,
+        "atr_pct": 0.0825
+      },
+      "composite": {
+        "score": 100,
+        "recommendation": "STRONG_BUY",
+        "emoji": "🚀🚀🚀"
+      },
+      "risk": {
+        "entry": 422.35,
+        "stop_loss": 401.23,
+        "take_profit": 456.14,
+        "kelly_pct": 7.8,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "DIS",
+      "name": "迪士尼",
+      "price": 130.02999877929688,
+      "indicators": {
+        "trend": {
+          "alignment": "多頭排列",
+          "signal": 3
+        },
+        "rsi": {
+          "rsi": 71.1,
+          "signal": -3
+        },
+        "macd": {
+          "status": "多頭動能",
+          "signal_strength": 1
+        },
+        "rs_rating": 63,
+        "atr_pct": 0.1373
+      },
+      "composite": {
+        "score": 63,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 127.43,
+        "stop_loss": 121.06,
+        "take_profit": 137.62,
+        "kelly_pct": 4.3,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
+      }
+    },
+    {
+      "code": "JPM",
+      "name": "摩根大通",
+      "price": 317.8500061035156,
+      "indicators": {
+        "trend": {
+          "alignment": "震盪整理",
+          "signal": 0
+        },
+        "rsi": {
+          "rsi": 39.6,
+          "signal": 0
+        },
+        "macd": {
+          "status": "空頭動能",
+          "signal_strength": -1
+        },
+        "rs_rating": 95,
+        "atr_pct": 0.1196
+      },
+      "composite": {
+        "score": 61,
+        "recommendation": "NEUTRAL",
+        "emoji": "➡️"
+      },
+      "risk": {
+        "entry": 311.49,
+        "stop_loss": 295.92,
+        "take_profit": 336.41,
+        "kelly_pct": 4.0,
+        "is_short": false,
+        "risk_note": "VIX乘數:0.9"
       }
     }
   ]
